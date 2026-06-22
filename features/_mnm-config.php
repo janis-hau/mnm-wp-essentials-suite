@@ -30,6 +30,18 @@ function mnm_get_features_settings_structure()
             ],
             'additional_html' => '<p>Insert the following code into your .htaccess to completely disable XML-RPC:</p><code>&lt;Files xmlrpc.php&gt;<br>Order Deny,Allow<br>Deny from all<br>&lt;/Files&gt;</code>'
         ],
+        'restrict_rest_api_users' => [
+            'label' => 'Restrict REST API Users',
+            'type'  => 'checkbox',
+            'description' => 'Hides WordPress REST user endpoints from unauthenticated visitors to reduce user enumeration.',
+            'fields' => [
+                'is_active' => [
+                    'label' => 'Enable',
+                    'type'  => 'checkbox',
+                    'description' => 'Return the default REST no-route response for /wp/v2/users requests unless the visitor is logged in.',
+                ],
+            ],
+        ],
         'block_wp_embed' => [
             'label' => 'Disable WP Embed Scripts',
             'type'  => 'checkbox',

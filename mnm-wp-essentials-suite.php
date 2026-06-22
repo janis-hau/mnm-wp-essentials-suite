@@ -14,7 +14,7 @@
  * Plugin URI: https://my-new.me/mnm-wp-essentials-suite
  * 
  * Description: The MNM WP Essentials Suite boosts WordPress site performance and security with a set of optimizations and utilities for a streamlined website management experience. Easily customize settings via a dedicated admin page.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: my-new.me
  * Author URI: https://my-new.me
  * License: GPL-3.0+
