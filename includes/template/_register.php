@@ -14,9 +14,7 @@ if (!function_exists('mnm_page_template')) {
      */
     function mnm_page_template($page_template)
     {
-        global $mnm_namespace_function;
-        // Retrieve the template configuration.
-        $template_config = mnm_get_dynamic_constant($mnm_namespace_function . '_templates');
+        $template_config = mnmwpes_get_template_config();
 
         // Get the current page's template slug.
         $template_slug = get_page_template_slug();
@@ -44,9 +42,7 @@ if (!function_exists('mnm_add_page_template_to_select')) {
      */
     function mnm_add_page_template_to_select($post_templates, $wp_theme, $post, $post_type)
     {
-        global $mnm_namespace_function;
-        // Retrieve the template configuration.
-        $template_config = mnm_get_dynamic_constant($mnm_namespace_function . '_templates');
+        $template_config = mnmwpes_get_template_config();
 
         // Add each custom template to the list of available templates.
         foreach ($template_config as $slug => $data) {

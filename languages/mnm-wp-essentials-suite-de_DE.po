@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MNM WP Essentials Suite 1.0.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-13 00:00+0000\n"
+"PO-Revision-Date: 2026-08-13 00:00+0000\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "<!-- HTML Minify | https://my-new.me | Size reduced by %1$s%% | From %2$d bytes to %3$d bytes -->"
+msgstr "<!-- HTML-Minify | https://my-new.me | Größe um %1$s%% reduziert | Von %2$d auf %3$d Bytes -->"
+
+msgid "Add info comment"
+msgstr "Info-Kommentar hinzufügen"
+
+msgid "Add the following code to .htaccess to block direct XML-RPC access:"
+msgstr "Füge den folgenden Code zur .htaccess hinzu, um direkten XML-RPC-Zugriff zu blockieren:"
+
+msgid "Adds compression information at the end of the HTML output."
+msgstr "Fügt am Ende der HTML-Ausgabe Informationen zur Komprimierung hinzu."
+
+msgid "Adjust the settings of the Heartbeat API."
+msgstr "Passt die Einstellungen der Heartbeat-API an."
+
+msgid "Atom Comment Feed"
+msgstr "Atom-Kommentar-Feed"
+
+msgid "Atom Feed"
+msgstr "Atom-Feed"
+
+msgid "Block External Connections"
+msgstr "Externe Verbindungen blockieren"
+
+msgid "Block XML-RPC"
+msgstr "XML-RPC blockieren"
+
+msgid "Configure Heartbeat API"
+msgstr "Heartbeat-API konfigurieren"
+
+msgid "Control the availability of RSS feeds on your website."
+msgstr "Steuert die Verfügbarkeit von RSS-Feeds auf deiner Website."
+
+msgid "Custom message shown when a disabled feed is requested."
+msgstr "Eigener Hinweis, der beim Aufruf eines deaktivierten Feeds angezeigt wird."
+
+msgid "Disable Message"
+msgstr "Hinweis bei deaktiviertem Feed"
+
+msgid "Disable RSS Feeds"
+msgstr "RSS-Feeds deaktivieren"
+
+msgid "Disable Responsive Images"
+msgstr "Responsive Bilder deaktivieren"
+
+msgid "Disable WP Embed Scripts"
+msgstr "WP-Embed-Skripte deaktivieren"
+
+msgid "Disable on specific pages"
+msgstr "Auf bestimmten Seiten deaktivieren"
+
+msgid "Disable the Heartbeat API except while editing posts and pages."
+msgstr "Deaktiviert die Heartbeat-API außer beim Bearbeiten von Beiträgen und Seiten."
+
+msgid "Disables WP Embed Scripts to improve performance and security."
+msgstr "Deaktiviert WP-Embed-Skripte, um Leistung und Sicherheit zu verbessern."
+
+msgid "Disables automatic srcset and sizes attributes for content images."
+msgstr "Deaktiviert automatische srcset- und sizes-Attribute für Inhaltsbilder."
+
+msgid "Disables the XML-RPC interface."
+msgstr "Deaktiviert die XML-RPC-Schnittstelle."
+
+msgid "Enable"
+msgstr "Aktivieren"
+
+msgid "Enable to block external connections."
+msgstr "Aktivieren, um externe Verbindungen zu blockieren."
+
+msgid "Enables HTML compression."
+msgstr "Aktiviert die HTML-Komprimierung."
+
+msgid "Enables compression of the HTML output."
+msgstr "Aktiviert die Komprimierung der HTML-Ausgabe."
+
+msgid "Feed not available. Please visit the homepage."
+msgstr "Feed nicht verfügbar. Bitte besuche die Startseite."
+
+msgid "HTML Compression"
+msgstr "HTML-Komprimierung"
+
+msgid "Heartbeat Frequency"
+msgstr "Heartbeat-Intervall"
+
+msgid "Hides WordPress REST user endpoints from unauthenticated visitors to reduce user enumeration."
+msgstr "Blendet WordPress-REST-Benutzerendpunkte für nicht angemeldete Besucher aus, um Benutzeraufzählung zu erschweren."
+
+msgid "Hosts that should not be blocked."
+msgstr "Hosts, die nicht blockiert werden sollen."
+
+msgid "Keep whitespace between tags"
+msgstr "Leerraum zwischen Tags beibehalten"
+
+msgid "Keeps whitespace between HTML tags."
+msgstr "Behält Leerraum zwischen HTML-Tags bei."
+
+msgid "MNM Example Template"
+msgstr "MNM-Beispieltemplate"
+
+msgid "MNM WP Essentials Suite"
+msgstr "MNM WP Essentials Suite"
+
+msgid "Main Page"
+msgstr "Hauptseite"
+
+msgid "RDF Feed"
+msgstr "RDF-Feed"
+
+msgid "RSS Feed"
+msgstr "RSS-Feed"
+
+msgid "RSS2 Comment Feed"
+msgstr "RSS2-Kommentar-Feed"
+
+msgid "RSS2 Feed"
+msgstr "RSS2-Feed"
+
+msgid "Remove Emoji Scripts"
+msgstr "Emoji-Skripte entfernen"
+
+msgid "Remove Extra Feed Links"
+msgstr "Zusätzliche Feed-Links entfernen"
+
+msgid "Remove Feed Links"
+msgstr "Feed-Links entfernen"
+
+msgid "Remove Index Relationship Link"
+msgstr "Index-Beziehungslink entfernen"
+
+msgid "Remove Inline Comment Styles"
+msgstr "Inline-Kommentar-Styles entfernen"
+
+msgid "Remove Parent Post Relationship Links"
+msgstr "Beziehungslinks zum übergeordneten Beitrag entfernen"
+
+msgid "Remove Previous/Next Post Relationship Links"
+msgstr "Beziehungslinks zu vorherigen/nächsten Beiträgen entfernen"
+
+msgid "Remove RSD Links"
+msgstr "RSD-Links entfernen"
+
+msgid "Remove Start Post Relationship Links"
+msgstr "Beziehungslinks zum Startbeitrag entfernen"
+
+msgid "Remove WLW Manifest Link"
+msgstr "WLW-Manifest-Link entfernen"
+
+msgid "Remove WordPress Shortlink"
+msgstr "WordPress-Shortlink entfernen"
+
+msgid "Remove WordPress Version"
+msgstr "WordPress-Version entfernen"
+
+msgid "Remove comments"
+msgstr "Kommentare entfernen"
+
+msgid "Removes HTML comments."
+msgstr "Entfernt HTML-Kommentare."
+
+msgid "Removes emoji scripts and styles from the frontend and admin area."
+msgstr "Entfernt Emoji-Skripte und -Styles aus Frontend und Administrationsbereich."
+
+msgid "Removes extra feed links for categories, tags, and other archives."
+msgstr "Entfernt zusätzliche Feed-Links für Kategorien, Schlagwörter und andere Archive."
+
+msgid "Removes inline styles added by the recent comments widget."
+msgstr "Entfernt Inline-Styles des Widgets für aktuelle Kommentare."
+
+msgid "Removes links to previous and next posts."
+msgstr "Entfernt Links zu vorherigen und nächsten Beiträgen."
+
+msgid "Removes parent post relationship links."
+msgstr "Entfernt Beziehungslinks zum übergeordneten Beitrag."
+
+msgid "Removes start post relationship links."
+msgstr "Entfernt Beziehungslinks zum Startbeitrag."
+
+msgid "Removes the Really Simple Discovery link."
+msgstr "Entfernt den Really-Simple-Discovery-Link."
+
+msgid "Removes the Windows Live Writer manifest link."
+msgstr "Entfernt den Manifest-Link für Windows Live Writer."
+
+msgid "Removes the WordPress shortlink from the head section."
+msgstr "Entfernt den WordPress-Shortlink aus dem Head-Bereich."
+
+msgid "Removes the WordPress version meta tag."
+msgstr "Entfernt den Meta-Tag mit der WordPress-Version."
+
+msgid "Removes the general feed links."
+msgstr "Entfernt die allgemeinen Feed-Links."
+
+msgid "Removes the index relationship link."
+msgstr "Entfernt den Index-Beziehungslink."
+
+msgid "Restrict REST API Users"
+msgstr "REST-API-Benutzer beschränken"
+
+msgid "Return the default REST no-route response for /wp/v2/users requests unless the visitor is logged in."
+msgstr "Gibt für /wp/v2/users die standardmäßige REST-Antwort „Route nicht gefunden“ zurück, solange der Besucher nicht angemeldet ist."
+
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+msgid "Select which elements should be removed from the WordPress head section."
+msgstr "Wähle aus, welche Elemente aus dem WordPress-Head entfernt werden sollen."
+
+msgid "Set the Heartbeat API interval in seconds."
+msgstr "Legt das Intervall der Heartbeat-API in Sekunden fest."
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Standard Feed"
+msgstr "Standard-Feed"
+
+msgid "The MNM WP Essentials Suite boosts WordPress site performance and security with a set of optimizations and utilities for a streamlined website management experience. Easily customize settings via a dedicated admin page."
+msgstr "Die MNM WP Essentials Suite verbessert die Leistung und Sicherheit von WordPress-Websites mit Optimierungen und Werkzeugen für eine übersichtliche Website-Verwaltung. Alle Einstellungen lassen sich bequem über eine eigene Administrationsseite anpassen."
+
+msgid "This request was blocked."
+msgstr "Diese Anfrage wurde blockiert."
+
+msgid "Tidy Up WordPress Head"
+msgstr "WordPress-Head aufräumen"
+
+msgid "Whitelist (one host per line)"
+msgstr "Positivliste (ein Host pro Zeile)"
+
+msgid "You do not have permission to access this page."
+msgstr "Du hast keine Berechtigung, diese Seite aufzurufen."
+
+msgid "You do not have permission to perform this action."
+msgstr "Du hast keine Berechtigung, diese Aktion auszuführen."

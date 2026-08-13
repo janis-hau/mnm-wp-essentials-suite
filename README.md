@@ -9,7 +9,7 @@ This plugin includes functionalities such as:
 - **Block External Connections**: Enable to block external connections. Includes whitelist functionality for addresses that should not be blocked.
 - **Block XML/RPC**: Disables the XML/RPC interface to enhance security.
 - **Disable WP Embed Scripts**: Disables WP Embed Scripts to speed up the site and increase security.
-- **HTML Compression**: Enables HTML compression, including options for inline CSS and JS compression, removing comments, and more.
+- **HTML Compression**: Enables conservative HTML whitespace compression and optional comment removal. Script, style, preformatted, and textarea blocks are preserved unchanged.
 - **Remove Emoji Scripts**: Removes emoji scripts and styles from the frontend and admin area.
 - **Remove Inline Comment Styles**: Removes inline styles added by the recent comments widget.
 - **Disable Responsive Images**: Disables the automatic addition of srcset and sizes attributes to images in content.
@@ -24,6 +24,26 @@ Once installed, all features can be configured via the plugin's settings page in
 
 - Navigate to the dedicated settings page to enable or disable specific features.
 - For features requiring more than a simple toggle, such as blocklists or numerical values, input fields are provided.
+
+The suite does not enqueue frontend CSS or JavaScript by default. Sites that already enforce a permanent REST user-route policy should leave **Restrict REST API Users** disabled and keep one clear policy owner.
+
+## Languages
+
+English is the source language. Compiled WordPress translations are included for German (`de_DE`) and Russian (`ru_RU`) under `languages/`.
+
+## Development checks
+
+Run the standalone loader and REST regression without a WordPress installation:
+
+```text
+php tests/standalone-regression.php
+```
+
+Rebuild the POT, PO, and MO catalogs after changing a user-facing string:
+
+```text
+php tools/build-translations.php
+```
 
 ## Based on MNM Base Plugin
 

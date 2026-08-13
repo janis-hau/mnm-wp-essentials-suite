@@ -5,11 +5,11 @@ function mnm_activate_feature_block_wp_embed() {
     $settings = get_mnm_feature_setting('block_wp_embed');
     
     if (isset($settings['is_active']) && $settings['is_active']) {
-        add_action('init', 'block_wp_embed');
+        add_action('init', 'mnmwpes_block_wp_embed');
     }
 }
 
-function block_wp_embed() {
+function mnmwpes_block_wp_embed() {
     wp_deregister_script('wp-embed');
 }
 
