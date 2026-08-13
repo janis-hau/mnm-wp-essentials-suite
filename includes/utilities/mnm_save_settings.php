@@ -5,7 +5,7 @@ function mnm_save_feature_settings()
     check_admin_referer('mnm-feature-settings-save', 'mnm-feature-settings-nonce');
 
     if (!current_user_can('manage_options')) {
-        wp_die('Unzureichende Berechtigungen');
+        wp_die(esc_html__('You do not have permission to perform this action.', 'mnm-wp-essentials-suite'));
     }
 
     $table_name = $wpdb->prefix . $mnm_namespace_function . '_feature_settings';

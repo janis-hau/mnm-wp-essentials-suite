@@ -3,39 +3,41 @@
 
 function mnm_pre_http_request_block($preempt, $parsed_args, $url)
 {
-    // Verwende nur außerhalb des Admin-Bereichs
+    unset($parsed_args);
+
     if (is_admin()) {
         return $preempt;
     }
 
-    // Hole die Einstellungen aus der Datenbank
     $settings = get_mnm_feature_setting('block_external_connections');
+    if (empty($settings['is_active'])) {
+        return $preempt;
+    }
 
-    // Überprüfe, ob das Feature aktiv ist
-    if (isset($settings['is_active']) && $settings['is_active']) {
-        // Behandle die Whitelist
-        $whitelist = isset($settings['settings']['whitelist']) ? explode("\n", trim($settings['settings']['whitelist'])) : [];
+    $whitelist_setting = $settings['settings']['whitelist'] ?? '';
+    $whitelist = preg_split('/\R+/', trim((string) $whitelist_setting)) ?: [];
+    $request_host = strtolower((string) wp_parse_url($url, PHP_URL_HOST));
 
-        // Überprüfe, ob die URL in der Whitelist enthalten ist
-        foreach ($whitelist as $whitelisted_domain) {
-            if (strpos($url, trim($whitelisted_domain)) !== false) {
-                return $preempt; // Erlaube die Anfrage, wenn URL in der Whitelist
-            }
+    foreach ($whitelist as $whitelisted_domain) {
+        $whitelisted_domain = trim($whitelisted_domain);
+        if ($whitelisted_domain === '') {
+            continue;
         }
 
-        // Blockiere die Anfrage, da sie nicht in der Whitelist enthalten ist
-        return new WP_Error('blocked', __('Diese Anfrage wurde blockiert.', 'mnmwpes'));
+        $candidate_url = strpos($whitelisted_domain, '://') === false
+            ? 'https://' . $whitelisted_domain
+            : $whitelisted_domain;
+        $allowed_host = strtolower((string) wp_parse_url($candidate_url, PHP_URL_HOST));
+
+        if (
+            $allowed_host !== ''
+            && ($request_host === $allowed_host || substr($request_host, -strlen('.' . $allowed_host)) === '.' . $allowed_host)
+        ) {
+            return $preempt;
+        }
     }
 
-    // Füge ein Logging hinzu
-    if (is_wp_error($preempt)) {
-        error_log('Anfrage blockiert: ' . $url);
-    } else {
-        error_log('Anfrage erlaubt: ' . $url);
-    }
-
-    // Gebe die ursprüngliche Antwort zurück, wenn das Feature nicht aktiv ist
-    return $preempt;
+    return new WP_Error('blocked', __('This request was blocked.', 'mnm-wp-essentials-suite'));
 }
 
 add_filter('pre_http_request', 'mnm_pre_http_request_block', 10, 3);

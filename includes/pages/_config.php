@@ -1,27 +1,22 @@
 <?php
-// File Path: wordpress\wp-content\plugins\wp-base-plugin\includes\pages\_config.php
 
-// Define a dynamic constant for the admin pages configuration.
-mnm_define_dynamic_constant(
-    $mnm_namespace_function . '_pages',
-    array(
-        // Define the main plugin page.
-        array(
-            'title'       => $mnm_plugin_data['Name'],      // The text to be displayed in the title tags of the page when the menu is selected.
-            'menu_title'  => $mnm_plugin_data['Name'],      // The text to be used for the menu.
-            'capability'  => 'manage_options',              // The capability required for this menu to be displayed to the user.
-            'slug'        => 'settings',                    // The slug name to refer to this menu by (should be unique).
-            'function'    => 'mnm_page_settings',           // The function to be called to output the content for this page.
-        ),
-        // Define a settings subpage.
-        // array(
-        //     // 'parent_slug' => $mnm_namespace_function,    // The slug name for the parent menu (or the file name of a standard WordPress admin page).
-        //     'title'       => $mnm_plugin_data['Name'],      // The text to be displayed in the title tags of the page when the menu is selected.
-        //     'menu_title'  => $mnm_plugin_data['Name'],      // The text to be used for the menu.
-        //     'capability'  => 'manage_options',              // The capability required for this menu to be displayed to the user.
-        //     'slug'        => 'settings',                    // The slug name to refer to this menu by (should be unique).
-        //     'function'    => 'mnm_page_settings',           // The function to be called to output the content for this page.
-        // )
-        // Additional pages can be added here.
-    )
-);
+/**
+ * Return the localized admin-page configuration.
+ *
+ * The function is evaluated from admin_menu, after the translation domain has
+ * been registered on init.
+ *
+ * @return array<int, array<string, string>>
+ */
+function mnmwpes_get_pages_config()
+{
+    return [
+        [
+            'title' => __('MNM WP Essentials Suite', 'mnm-wp-essentials-suite'),
+            'menu_title' => __('MNM WP Essentials Suite', 'mnm-wp-essentials-suite'),
+            'capability' => 'manage_options',
+            'slug' => 'settings',
+            'function' => 'mnm_page_settings',
+        ],
+    ];
+}

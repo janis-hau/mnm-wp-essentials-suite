@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MNM WP Essentials Suite 1.0.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-13 00:00+0000\n"
+"PO-Revision-Date: 2026-08-13 00:00+0000\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "<!-- HTML Minify | https://my-new.me | Size reduced by %1$s%% | From %2$d bytes to %3$d bytes -->"
+msgstr ""
+
+msgid "Add info comment"
+msgstr ""
+
+msgid "Add the following code to .htaccess to block direct XML-RPC access:"
+msgstr ""
+
+msgid "Adds compression information at the end of the HTML output."
+msgstr ""
+
+msgid "Adjust the settings of the Heartbeat API."
+msgstr ""
+
+msgid "Atom Comment Feed"
+msgstr ""
+
+msgid "Atom Feed"
+msgstr ""
+
+msgid "Block External Connections"
+msgstr ""
+
+msgid "Block XML-RPC"
+msgstr ""
+
+msgid "Configure Heartbeat API"
+msgstr ""
+
+msgid "Control the availability of RSS feeds on your website."
+msgstr ""
+
+msgid "Custom message shown when a disabled feed is requested."
+msgstr ""
+
+msgid "Disable Message"
+msgstr ""
+
+msgid "Disable RSS Feeds"
+msgstr ""
+
+msgid "Disable Responsive Images"
+msgstr ""
+
+msgid "Disable WP Embed Scripts"
+msgstr ""
+
+msgid "Disable on specific pages"
+msgstr ""
+
+msgid "Disable the Heartbeat API except while editing posts and pages."
+msgstr ""
+
+msgid "Disables WP Embed Scripts to improve performance and security."
+msgstr ""
+
+msgid "Disables automatic srcset and sizes attributes for content images."
+msgstr ""
+
+msgid "Disables the XML-RPC interface."
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Enable to block external connections."
+msgstr ""
+
+msgid "Enables HTML compression."
+msgstr ""
+
+msgid "Enables compression of the HTML output."
+msgstr ""
+
+msgid "Feed not available. Please visit the homepage."
+msgstr ""
+
+msgid "HTML Compression"
+msgstr ""
+
+msgid "Heartbeat Frequency"
+msgstr ""
+
+msgid "Hides WordPress REST user endpoints from unauthenticated visitors to reduce user enumeration."
+msgstr ""
+
+msgid "Hosts that should not be blocked."
+msgstr ""
+
+msgid "Keep whitespace between tags"
+msgstr ""
+
+msgid "Keeps whitespace between HTML tags."
+msgstr ""
+
+msgid "MNM Example Template"
+msgstr ""
+
+msgid "MNM WP Essentials Suite"
+msgstr ""
+
+msgid "Main Page"
+msgstr ""
+
+msgid "RDF Feed"
+msgstr ""
+
+msgid "RSS Feed"
+msgstr ""
+
+msgid "RSS2 Comment Feed"
+msgstr ""
+
+msgid "RSS2 Feed"
+msgstr ""
+
+msgid "Remove Emoji Scripts"
+msgstr ""
+
+msgid "Remove Extra Feed Links"
+msgstr ""
+
+msgid "Remove Feed Links"
+msgstr ""
+
+msgid "Remove Index Relationship Link"
+msgstr ""
+
+msgid "Remove Inline Comment Styles"
+msgstr ""
+
+msgid "Remove Parent Post Relationship Links"
+msgstr ""
+
+msgid "Remove Previous/Next Post Relationship Links"
+msgstr ""
+
+msgid "Remove RSD Links"
+msgstr ""
+
+msgid "Remove Start Post Relationship Links"
+msgstr ""
+
+msgid "Remove WLW Manifest Link"
+msgstr ""
+
+msgid "Remove WordPress Shortlink"
+msgstr ""
+
+msgid "Remove WordPress Version"
+msgstr ""
+
+msgid "Remove comments"
+msgstr ""
+
+msgid "Removes HTML comments."
+msgstr ""
+
+msgid "Removes emoji scripts and styles from the frontend and admin area."
+msgstr ""
+
+msgid "Removes extra feed links for categories, tags, and other archives."
+msgstr ""
+
+msgid "Removes inline styles added by the recent comments widget."
+msgstr ""
+
+msgid "Removes links to previous and next posts."
+msgstr ""
+
+msgid "Removes parent post relationship links."
+msgstr ""
+
+msgid "Removes start post relationship links."
+msgstr ""
+
+msgid "Removes the Really Simple Discovery link."
+msgstr ""
+
+msgid "Removes the Windows Live Writer manifest link."
+msgstr ""
+
+msgid "Removes the WordPress shortlink from the head section."
+msgstr ""
+
+msgid "Removes the WordPress version meta tag."
+msgstr ""
+
+msgid "Removes the general feed links."
+msgstr ""
+
+msgid "Removes the index relationship link."
+msgstr ""
+
+msgid "Restrict REST API Users"
+msgstr ""
+
+msgid "Return the default REST no-route response for /wp/v2/users requests unless the visitor is logged in."
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Select which elements should be removed from the WordPress head section."
+msgstr ""
+
+msgid "Set the Heartbeat API interval in seconds."
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Standard Feed"
+msgstr ""
+
+msgid "The MNM WP Essentials Suite boosts WordPress site performance and security with a set of optimizations and utilities for a streamlined website management experience. Easily customize settings via a dedicated admin page."
+msgstr ""
+
+msgid "This request was blocked."
+msgstr ""
+
+msgid "Tidy Up WordPress Head"
+msgstr ""
+
+msgid "Whitelist (one host per line)"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "You do not have permission to perform this action."
+msgstr ""

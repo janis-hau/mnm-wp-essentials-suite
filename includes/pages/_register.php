@@ -8,16 +8,13 @@
  * based on a configuration from a dynamic constant. It checks if the function
  * 'register_plugin_pages' already exists to prevent function redeclaration.
  */
-if (!function_exists('register_plugin_pages')) {
+if (!function_exists('mnmwpes_register_plugin_pages')) {
     // Hook the function to the 'admin_menu' action
-    add_action('admin_menu', 'register_plugin_pages');
+    add_action('admin_menu', 'mnmwpes_register_plugin_pages');
 
-    function register_plugin_pages()
+    function mnmwpes_register_plugin_pages()
     {
-        global $mnm_namespace_function;
-
-        // Retrieve the array of pages from the dynamic constant.
-        $pages = mnm_get_dynamic_constant($mnm_namespace_function . '_pages');
+        $pages = mnmwpes_get_pages_config();
 
         // Iterate through each page configuration in the array.
         foreach ($pages as $page) {

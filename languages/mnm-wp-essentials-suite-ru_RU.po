@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MNM WP Essentials Suite 1.0.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-13 00:00+0000\n"
+"PO-Revision-Date: 2026-08-13 00:00+0000\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "<!-- HTML Minify | https://my-new.me | Size reduced by %1$s%% | From %2$d bytes to %3$d bytes -->"
+msgstr "<!-- HTML Minify | https://my-new.me | Размер уменьшен на %1$s%% | С %2$d до %3$d байт -->"
+
+msgid "Add info comment"
+msgstr "Добавлять информационный комментарий"
+
+msgid "Add the following code to .htaccess to block direct XML-RPC access:"
+msgstr "Добавьте следующий код в .htaccess, чтобы заблокировать прямой доступ к XML-RPC:"
+
+msgid "Adds compression information at the end of the HTML output."
+msgstr "Добавляет сведения о сжатии в конец HTML-вывода."
+
+msgid "Adjust the settings of the Heartbeat API."
+msgstr "Изменяет параметры Heartbeat API."
+
+msgid "Atom Comment Feed"
+msgstr "Лента комментариев Atom"
+
+msgid "Atom Feed"
+msgstr "Лента Atom"
+
+msgid "Block External Connections"
+msgstr "Блокировать внешние подключения"
+
+msgid "Block XML-RPC"
+msgstr "Блокировать XML-RPC"
+
+msgid "Configure Heartbeat API"
+msgstr "Настроить Heartbeat API"
+
+msgid "Control the availability of RSS feeds on your website."
+msgstr "Управляет доступностью RSS-лент на сайте."
+
+msgid "Custom message shown when a disabled feed is requested."
+msgstr "Пользовательское сообщение при запросе отключённой ленты."
+
+msgid "Disable Message"
+msgstr "Сообщение об отключении"
+
+msgid "Disable RSS Feeds"
+msgstr "Отключить RSS-ленты"
+
+msgid "Disable Responsive Images"
+msgstr "Отключить адаптивные изображения"
+
+msgid "Disable WP Embed Scripts"
+msgstr "Отключить скрипты WP Embed"
+
+msgid "Disable on specific pages"
+msgstr "Отключить на определённых страницах"
+
+msgid "Disable the Heartbeat API except while editing posts and pages."
+msgstr "Отключает Heartbeat API, кроме режима редактирования записей и страниц."
+
+msgid "Disables WP Embed Scripts to improve performance and security."
+msgstr "Отключает скрипты WP Embed для повышения производительности и безопасности."
+
+msgid "Disables automatic srcset and sizes attributes for content images."
+msgstr "Отключает автоматические атрибуты srcset и sizes для изображений в содержимом."
+
+msgid "Disables the XML-RPC interface."
+msgstr "Отключает интерфейс XML-RPC."
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Enable to block external connections."
+msgstr "Включите, чтобы блокировать внешние подключения."
+
+msgid "Enables HTML compression."
+msgstr "Включает сжатие HTML."
+
+msgid "Enables compression of the HTML output."
+msgstr "Включает сжатие HTML-вывода."
+
+msgid "Feed not available. Please visit the homepage."
+msgstr "Лента недоступна. Перейдите на главную страницу."
+
+msgid "HTML Compression"
+msgstr "Сжатие HTML"
+
+msgid "Heartbeat Frequency"
+msgstr "Интервал Heartbeat"
+
+msgid "Hides WordPress REST user endpoints from unauthenticated visitors to reduce user enumeration."
+msgstr "Скрывает пользовательские конечные точки WordPress REST от неавторизованных посетителей, чтобы затруднить перебор пользователей."
+
+msgid "Hosts that should not be blocked."
+msgstr "Хосты, которые не следует блокировать."
+
+msgid "Keep whitespace between tags"
+msgstr "Сохранять пробелы между тегами"
+
+msgid "Keeps whitespace between HTML tags."
+msgstr "Сохраняет пробелы между HTML-тегами."
+
+msgid "MNM Example Template"
+msgstr "Пример шаблона MNM"
+
+msgid "MNM WP Essentials Suite"
+msgstr "MNM WP Essentials Suite"
+
+msgid "Main Page"
+msgstr "Главная страница"
+
+msgid "RDF Feed"
+msgstr "Лента RDF"
+
+msgid "RSS Feed"
+msgstr "Лента RSS"
+
+msgid "RSS2 Comment Feed"
+msgstr "Лента комментариев RSS2"
+
+msgid "RSS2 Feed"
+msgstr "Лента RSS2"
+
+msgid "Remove Emoji Scripts"
+msgstr "Удалить скрипты эмодзи"
+
+msgid "Remove Extra Feed Links"
+msgstr "Удалить дополнительные ссылки лент"
+
+msgid "Remove Feed Links"
+msgstr "Удалить ссылки лент"
+
+msgid "Remove Index Relationship Link"
+msgstr "Удалить ссылку отношения index"
+
+msgid "Remove Inline Comment Styles"
+msgstr "Удалить встроенные стили комментариев"
+
+msgid "Remove Parent Post Relationship Links"
+msgstr "Удалить ссылки на родительскую запись"
+
+msgid "Remove Previous/Next Post Relationship Links"
+msgstr "Удалить ссылки на предыдущую/следующую запись"
+
+msgid "Remove RSD Links"
+msgstr "Удалить ссылки RSD"
+
+msgid "Remove Start Post Relationship Links"
+msgstr "Удалить ссылки на начальную запись"
+
+msgid "Remove WLW Manifest Link"
+msgstr "Удалить ссылку манифеста WLW"
+
+msgid "Remove WordPress Shortlink"
+msgstr "Удалить короткую ссылку WordPress"
+
+msgid "Remove WordPress Version"
+msgstr "Удалить версию WordPress"
+
+msgid "Remove comments"
+msgstr "Удалять комментарии"
+
+msgid "Removes HTML comments."
+msgstr "Удаляет HTML-комментарии."
+
+msgid "Removes emoji scripts and styles from the frontend and admin area."
+msgstr "Удаляет скрипты и стили эмодзи из публичной и административной частей."
+
+msgid "Removes extra feed links for categories, tags, and other archives."
+msgstr "Удаляет дополнительные ссылки лент для рубрик, меток и других архивов."
+
+msgid "Removes inline styles added by the recent comments widget."
+msgstr "Удаляет встроенные стили, добавленные виджетом последних комментариев."
+
+msgid "Removes links to previous and next posts."
+msgstr "Удаляет ссылки на предыдущую и следующую записи."
+
+msgid "Removes parent post relationship links."
+msgstr "Удаляет ссылки отношения к родительской записи."
+
+msgid "Removes start post relationship links."
+msgstr "Удаляет ссылки отношения к начальной записи."
+
+msgid "Removes the Really Simple Discovery link."
+msgstr "Удаляет ссылку Really Simple Discovery."
+
+msgid "Removes the Windows Live Writer manifest link."
+msgstr "Удаляет ссылку манифеста Windows Live Writer."
+
+msgid "Removes the WordPress shortlink from the head section."
+msgstr "Удаляет короткую ссылку WordPress из секции head."
+
+msgid "Removes the WordPress version meta tag."
+msgstr "Удаляет метатег с версией WordPress."
+
+msgid "Removes the general feed links."
+msgstr "Удаляет общие ссылки лент."
+
+msgid "Removes the index relationship link."
+msgstr "Удаляет ссылку отношения index."
+
+msgid "Restrict REST API Users"
+msgstr "Ограничить пользователей REST API"
+
+msgid "Return the default REST no-route response for /wp/v2/users requests unless the visitor is logged in."
+msgstr "Возвращает стандартный ответ REST об отсутствии маршрута для запросов /wp/v2/users, если посетитель не авторизован."
+
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+msgid "Select which elements should be removed from the WordPress head section."
+msgstr "Выберите элементы, которые нужно удалить из секции head WordPress."
+
+msgid "Set the Heartbeat API interval in seconds."
+msgstr "Задаёт интервал Heartbeat API в секундах."
+
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+msgid "Standard Feed"
+msgstr "Стандартная лента"
+
+msgid "The MNM WP Essentials Suite boosts WordPress site performance and security with a set of optimizations and utilities for a streamlined website management experience. Easily customize settings via a dedicated admin page."
+msgstr "MNM WP Essentials Suite повышает производительность и безопасность сайтов WordPress с помощью набора оптимизаций и инструментов для удобного управления. Все параметры можно настроить на отдельной странице администрирования."
+
+msgid "This request was blocked."
+msgstr "Этот запрос был заблокирован."
+
+msgid "Tidy Up WordPress Head"
+msgstr "Очистить секцию head WordPress"
+
+msgid "Whitelist (one host per line)"
+msgstr "Белый список (один хост в строке)"
+
+msgid "You do not have permission to access this page."
+msgstr "У вас нет прав для доступа к этой странице."
+
+msgid "You do not have permission to perform this action."
+msgstr "У вас нет прав для выполнения этого действия."

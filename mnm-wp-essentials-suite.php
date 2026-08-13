@@ -14,12 +14,12 @@
  * Plugin URI: https://my-new.me/mnm-wp-essentials-suite
  * 
  * Description: The MNM WP Essentials Suite boosts WordPress site performance and security with a set of optimizations and utilities for a streamlined website management experience. Easily customize settings via a dedicated admin page.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: my-new.me
  * Author URI: https://my-new.me
  * License: GPL-3.0+
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html.en
- * Text Domain: mnmwpes
+ * Text Domain: mnm-wp-essentials-suite
  * Domain Path: /languages
  * Plugin Namespace: mnmwpes
  */
@@ -70,6 +70,8 @@ $mnm_plugin_data = get_file_data(__FILE__, $mnm_plugin_headers);
  */
 $mnm_namespace_function = strtolower($mnm_plugin_data['namespace']);
 $mnm_namespace_constant = strtoupper($mnm_plugin_data['namespace']);
+$GLOBALS['mnm_namespace_function'] = $mnm_namespace_function;
+$GLOBALS['mnm_namespace_constant'] = $mnm_namespace_constant;
 
 
 /******************************************************************************
@@ -86,6 +88,26 @@ $mnm_namespace_constant = strtoupper($mnm_plugin_data['namespace']);
  *   - Retrieve dynamic constants: mnm_get_dynamic_constant('CONST_NAME');
  */
 require_once plugin_dir_path(__FILE__) . 'includes/helper/mnm-dynamic-constants.php';
+
+/**
+ * Define the plugin constants before any file tries to use the plugin path.
+ */
+if (!defined($mnm_namespace_constant . '_VERSION')) {
+    define($mnm_namespace_constant . '_VERSION', $mnm_plugin_data['Version']);
+}
+
+if (!defined($mnm_namespace_constant . '_PATH')) {
+    mnm_define_dynamic_constant($mnm_namespace_constant . '_PATH', plugin_dir_path(__FILE__));
+}
+
+if (!defined($mnm_namespace_constant . '_URL')) {
+    mnm_define_dynamic_constant($mnm_namespace_constant . '_URL', plugin_dir_url(__FILE__));
+}
+
+/**
+ * Load translations after all plugins are available.
+ */
+require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'includes/mnm-load-textdomain.php';
 
 /**
  * DEBUGGING HELPERS
@@ -127,43 +149,6 @@ require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'incl
 
 
 /******************************************************************************
- * CONSTANTS
- * 
- * Define global constants used throughout the plugin for easier maintenance and access.
- */
-
-/**
- * VERSION CONSTANT
- * 
- * Defines the version of the plugin using the version information from the plugin header.
- * Helps in managing plugin updates and compatibility checks.
- */
-if (!defined($mnm_namespace_constant . '_VERSION')) {
-    define($mnm_namespace_constant . '_VERSION', $mnm_plugin_data['Version']);
-}
-
-/**
- * PATH CONSTANT
- * 
- * Defines the absolute path to the plugin directory.
- * Useful for including files and referencing plugin assets.
- */
-if (!defined($mnm_namespace_constant . '_PATH')) {
-    mnm_define_dynamic_constant($mnm_namespace_constant . '_PATH', plugin_dir_path(__FILE__));
-}
-
-/**
- * URL CONSTANT
- * 
- * Defines the URL to the root of the plugin directory.
- * Useful for linking to assets like JavaScript, CSS, and image files.
- */
-if (!defined($mnm_namespace_constant . '_URL')) {
-    mnm_define_dynamic_constant($mnm_namespace_constant . '_URL', plugin_dir_url(__FILE__));
-}
-
-
-/******************************************************************************
  * DATABASES
  * 
  * Includes files for setting up and configuring the plugin's database tables.
@@ -171,6 +156,7 @@ if (!defined($mnm_namespace_constant . '_URL')) {
  */
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'includes/database/_config.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'includes/database/_register.php';
+register_activation_hook(__FILE__, 'mnm_create_update_database_tables');
 
 
 /******************************************************************************
@@ -218,6 +204,7 @@ require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'feat
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-remove-emoji.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-remove-inline-comment-style.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-remove-wp-responsive-images.php';
+require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-restrict-rest-api-users.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-rss-feed-turn-off.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-stop-heartbeat.php';
 require_once mnm_get_dynamic_constant($mnm_namespace_constant . '_PATH') . 'features/mnm-tidy-up_wordpress_head.php';

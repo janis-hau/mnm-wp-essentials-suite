@@ -6,13 +6,13 @@ function mnm_page_settings()
 
     // Sicherstellen, dass Änderungen nur von Benutzern mit entsprechender Berechtigung vorgenommen werden können
     if (!current_user_can('manage_options')) {
-        wp_die(__('Sie haben nicht die erforderlichen Berechtigungen, um diese Seite aufzurufen.'));
+        wp_die(esc_html__('You do not have permission to access this page.', 'mnm-wp-essentials-suite'));
     }
 
     // Speichern der Einstellungen, wenn das Formular übermittelt wird
     if (isset($_POST['submit']) && check_admin_referer('mnm-feature-settings-save', 'mnm-feature-settings-nonce')) {
         // Hier würde die Logik zum Speichern der Einstellungen stehen.
-        echo '<div class="updated"><p>Einstellungen gespeichert.</p></div>';
+        echo '<div class="updated"><p>' . esc_html__('Settings saved.', 'mnm-wp-essentials-suite') . '</p></div>';
     }
 
     // Dynamisch das Formular basierend auf der Struktur generieren
@@ -108,7 +108,7 @@ function mnm_page_settings()
         echo '</div>'; // /.feature
     }
 
-    submit_button('Einstellungen speichern');
+    submit_button(__('Save Settings', 'mnm-wp-essentials-suite'));
     echo '</form>';
     echo '</div>';
 }

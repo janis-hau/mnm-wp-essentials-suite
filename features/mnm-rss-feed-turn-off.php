@@ -1,10 +1,16 @@
 <?php
-// FILE PATH: wp-content\plugins\mnm-wp-essentials-suite\features\mnm-rss-feed-turn-off.php
 
 function mnm_configure_feed_settings()
 {
-    $settings = get_mnm_feature_setting('rss_feed_turn_off');
-    $disable_message = !empty($settings['disable_message']) ? $settings['disable_message'] : 'Feed nicht verfügbar. Bitte besuche die Homepage.';
+    $feature_settings = get_mnm_feature_setting('rss_feed_turn_off');
+    if (empty($feature_settings['settings']) || !is_array($feature_settings['settings'])) {
+        return;
+    }
+
+    $settings = $feature_settings['settings'];
+    $disable_message = !empty($settings['disable_message'])
+        ? $settings['disable_message']
+        : __('Feed not available. Please visit the homepage.', 'mnm-wp-essentials-suite');
 
     $feeds = [
         'do_feed',
@@ -24,4 +30,5 @@ function mnm_configure_feed_settings()
         }
     }
 }
-add_action('after_setup_theme', 'mnm_configure_feed_settings');
+
+add_action('init', 'mnm_configure_feed_settings', 20);
